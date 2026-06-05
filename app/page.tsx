@@ -1,65 +1,135 @@
-import Image from "next/image";
+import Navbar from "@/components/Navbar";
+import Image from "next/image"; 
+import SectionTitle from "@/components/sections/SectionTitle";
+import FeaturedProjects from "@/components/sections/FeaturedProjects";
+import Services from "@/components/sections/Services";
+import Testimonials from "@/components/sections/Testimonials";
+import Footer from "@/components/sections/Footer";
+import CTA from "@/components/sections/CTA";
+import{BadgeCheck, ShieldCheck, HardHat, Trophy, Check} from "lucide-react";
 
-export default function Home() {
+export default function Home(){
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <main>
+      <Navbar />
+
+      <section className="relative h-screen overflow-hidden">
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
+          src="/images/hero-construction.jpg"
+          alt="Construction site"
+          fill
           priority
+          className="object-cover"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/30" />
+        <div className="relative flex h-full items-center">
+          <div className="mx-auto max-w-8xl px-6">
+            <h1 className="max-w-5xl text-4xl md:text-7xl lg:text-8xl font-bold text-white md:text-7xl">
+              Trusted Construction & Renovation Experts in Limburg
+            </h1>
+
+            <p className="mt-6 max-w-2xl text-lg text-gray-200 md:text-xl">
+              Over 20 years of experience delivering high-quality renovation,
+              extension and residential construction projects.
+            </p>
+
+            <div className="mt-10 flex gap-4">
+              <button className="rounded bg-yellow-500 px-8 py-4 font-semibold text-black transition-all duration-300 hover:bg-yellow-400 hover:-translate-y-1">
+                Request a Quote
+              </button>
+
+              <button className="rounded border border-white px-8 py-4 font-semibold text-white transition-all duration-300 hover:bg-white hover:text-black hover:-translate-y-1">
+                View Projects
+              </button>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="bg-zinc-900 py-24">
+        <div className="mx-auto max-w-7xl px-6">
+
+          <SectionTitle
+            title="Why Homeowners Choose Us"
+            subtitle="We deliver quality craftsmanship, transparent pricing and dependable project management."
+          />
+
+          <div className="grid gap-8 md:grid-cols-4">
+            <div className="rounded-lg border p-8 text-center">
+              
+              <div className="mb-4 flex justify-center">
+                <HardHat
+                  size={36}
+                  className="mb-4 text-yellow-500"
+                />
+              </div>
+              <h3 className="text-4xl font-bold text-yellow-500">
+                500+
+              </h3>
+              <p className="mt-2 font-medium">
+                Projects Completed
+              </p>
+            </div>
+
+            <div className="rounded-lg border p-8 text-center">
+                <div className="mb-4 flex justify-center">
+                <Trophy
+                  size={36}
+                  className="mb-4 text-yellow-500"
+                />
+              </div>
+              <h3 className="text-4xl font-bold text-yellow-500">
+                20+
+              </h3>
+              <p className="mt-2 font-medium">
+                Years of Experience
+              </p>
+            </div>
+
+            <div className ="rounded-lg border p-8 text-center">
+                <div className="mb-4 flex justify-center">
+                <ShieldCheck
+                  size={36}
+                  className="mb-4 text-yellow-500"
+                />
+              </div>
+              <h3 className="text-4xl font-bold text-yellow-500">
+                100%
+              </h3>   
+              <p className="mt-2 font-medium">
+                Fully Insured
+              </p>        
+            </div>
+
+            <div className="rounded-lg border p-8 text-center">
+                <div className="mb-4 flex justify-center">
+                <Check
+                  size={36}
+                  className="mb-4 text-yellow-500"
+                />
+              </div>
+              <h3 className="text-4xl font-bold text-yellow-500">
+                Fixed
+              </h3>
+              <p className="mt-2 font-medium">
+                Upfront Pricing
+              </p>
+            </div>
+          </div>
+        </div>      
+      </section>  
+
+      <FeaturedProjects />
+
+      <Services />
+
+      <Testimonials />
+
+      <CTA />
+
+      <Footer />
+    </main>
   );
 }
+
