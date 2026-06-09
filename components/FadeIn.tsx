@@ -22,6 +22,7 @@ export default function FadeIn({
             }}
             transition={{
                 duration: 0.6,
+                ease: "easeOut",
             }}
         >
             {children}

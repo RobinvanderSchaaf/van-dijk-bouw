@@ -13,7 +13,7 @@ export default function Home(){
     <main>
       <Navbar />
 
-      <section className="relative h-screen overflow-hidden">
+      <section className="relative h-screen overflow-hidden pt-24">
         <Image
           src="/images/hero-construction.jpg"
           alt="Construction site"

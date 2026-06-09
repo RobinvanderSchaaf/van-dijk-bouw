@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export default function Footer(){
     return(
-        <footer className="bg-zinc-950 py-6 text-white">
-            <div className="mx-auto max-w-7xl px-6">
+        <footer className="bg-zinc-950 text-white relative z-10">
+            <div className="mx-auto max-w-7xl px-6 py-12">
 
                 <div className="grid gap-12 md:grid-cols-3">
                     <div>
